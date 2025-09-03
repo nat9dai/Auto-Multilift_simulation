@@ -1,0 +1,8 @@
+[submodule "src/mavros"]
+	path = src/mavros
+	url = https://github.com/mavlink/mavros.git
+	branch = master
+[submodule "src/geom_multilift"]
+	path = src/geom_multilift
+	url = https://github.com/nat9dai/geom_multilift.git
+	branch = main
